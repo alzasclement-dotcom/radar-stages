@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 19 novembre 2026
+## Dernier passage : 2 décembre 2026
+
+Revérification de 37 offres (36 LinkedIn et BNP Paribas) : 5 expirées (Patrimovie, Natixis Wealth Management assistant gérant conseil, Société Générale Private Banking x2, La Française Real Estate Managers), 8 ajoutées dont la première banque privée à Montpellier (Caisse d'Epargne Languedoc-Roussillon). **45 actives : objectif de 40 atteint.** Recherche limitée à 3 requêtes LinkedIn (limite de débit) et une recherche WTTJ ; écartées : CIC Sud Ouest et CA Ille-et-Vilaine (M2 / Bac+5), KAYS, HSBC et Global Icons (début mars 2027), BNP Paribas AM, Omnes Capital et Jolt Capital (grandes écoles). Offres non revérifiées : 5 Rothschild & Co (site refusé, 403).
+
+## Passage du 19 novembre 2026
 
 Revérification de 33 offres LinkedIn dans le navigateur intégré : 1 expirée (CE Bretagne Pays de Loire analyste investissements, « candidatures plus acceptées »), 1 supprimée pour niveau (ClubFunding Portfolio Management Intern, Bac+5 fin d'études), 0 ajoutée. **36 actives : objectif de 40 non atteint.** Raison : une seule recherche LinkedIn (gestion de patrimoine, 7 jours) faite avant un mur de connexion ; les nouvelles candidates ont été écartées (Groupe Premium : Bac+5 fin d'études ; Heritage Holdings : master exigé ; SG Private Banking Paris : doublon du validateur ; BNP PAM et La France Mutualiste non lues en entier). Offres non revérifiées : 6 Rothschild & Co (site refusé dans le navigateur intégré).
 
