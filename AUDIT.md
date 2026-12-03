@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 2 décembre 2026
+## Dernier passage : 3 décembre 2026
+
+Revérification de 40 offres (39 LinkedIn et BNP Paribas) : 1 expirée (LCL chargé d'affaires entreprises adjoint Nancy, page introuvable). 10 ajoutées, dont Cyrus Herez assistant chef de produits (score 98), CNP Assurances unités de compte (89), Add Value Assurances (89), Founders Future relations investisseurs republiée (87) et un deuxième stage à Montpellier (Crédit Agricole du Languedoc, grands comptes). **54 actives : objectif de 40 atteint.** Écartées pour niveau : ClubFunding (M2), Mirova, Praemia REIM, Groupe Premium, Swiss Life AM, BPCE, CA Toulouse 31 (Bac+5 ou dernière année). Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
+
+## Passage du 2 décembre 2026
 
 Revérification de 37 offres (36 LinkedIn et BNP Paribas) : 5 expirées (Patrimovie, Natixis Wealth Management assistant gérant conseil, Société Générale Private Banking x2, La Française Real Estate Managers), 8 ajoutées dont la première banque privée à Montpellier (Caisse d'Epargne Languedoc-Roussillon). **45 actives : objectif de 40 atteint.** Recherche limitée à 3 requêtes LinkedIn (limite de débit) et une recherche WTTJ ; écartées : CIC Sud Ouest et CA Ille-et-Vilaine (M2 / Bac+5), KAYS, HSBC et Global Icons (début mars 2027), BNP Paribas AM, Omnes Capital et Jolt Capital (grandes écoles). Offres non revérifiées : 5 Rothschild & Co (site refusé, 403).
 
