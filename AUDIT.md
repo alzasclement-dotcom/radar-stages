@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 3 décembre 2026
+## Dernier passage : 6 décembre 2026
+
+Revérification de 49 offres (48 LinkedIn et BNP Paribas) : 2 expirées (Founders Future relations investisseurs et Caisse d'Épargne Bretagne Pays de Loire chargé d'expertise crédit, pages introuvables). 4 ajoutées : BNP Paribas AM Strategic Partnerships Office (score 97), Camerone Capital republiée (90), Anaxago relations investisseurs SDR via WTTJ (89), CORUM opérations clients assurance vie et SCPI via WTTJ (67). **56 actives : objectif de 40 atteint.** Écartées pour niveau : CIC Sud Ouest, RYDGE Conseil, Climb (M2), Praemia REIM, Caisse d'Epargne Languedoc-Roussillon assistant chargé d'affaires (Bac+5), Omnes Capital (dernière année de grande école). Recherche Île-de-France interrompue par la limite de débit LinkedIn. Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
+
+## Passage du 3 décembre 2026
 
 Revérification de 40 offres (39 LinkedIn et BNP Paribas) : 1 expirée (LCL chargé d'affaires entreprises adjoint Nancy, page introuvable). 10 ajoutées, dont Cyrus Herez assistant chef de produits (score 98), CNP Assurances unités de compte (89), Add Value Assurances (89), Founders Future relations investisseurs republiée (87) et un deuxième stage à Montpellier (Crédit Agricole du Languedoc, grands comptes). **54 actives : objectif de 40 atteint.** Écartées pour niveau : ClubFunding (M2), Mirova, Praemia REIM, Groupe Premium, Swiss Life AM, BPCE, CA Toulouse 31 (Bac+5 ou dernière année). Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
 
