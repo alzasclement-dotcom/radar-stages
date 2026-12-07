@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 6 décembre 2026
+## Dernier passage : 7 décembre 2026
+
+Revérification de 51 offres (LinkedIn, WTTJ, BNP Paribas) : 1 expirée (Camerone Capital, page LinkedIn introuvable). 4 ajoutées : Arkéa ProCapital Services gestionnaire assurance vie (score 84), CACEIS Client Coverage Manager (82), Caisse d'Epargne Ile-de-France chargé d'affaires entrepreneurs (82), Crédit Agricole du Languedoc chargé d'affaires PME/ETI à Narbonne (70). **59 actives : objectif de 40 atteint.** Écartées pour niveau : Crédit Mutuel Arkéa (coverage family office, capital investissement), ClubFunding x2, Sienna IM, Groupe Premium, Swiss Life AM, CA Toulouse 31, Coinhouse (Bac+5, M2 ou dernière année). Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
+
+## Passage du 6 décembre 2026
 
 Revérification de 49 offres (48 LinkedIn et BNP Paribas) : 2 expirées (Founders Future relations investisseurs et Caisse d'Épargne Bretagne Pays de Loire chargé d'expertise crédit, pages introuvables). 4 ajoutées : BNP Paribas AM Strategic Partnerships Office (score 97), Camerone Capital republiée (90), Anaxago relations investisseurs SDR via WTTJ (89), CORUM opérations clients assurance vie et SCPI via WTTJ (67). **56 actives : objectif de 40 atteint.** Écartées pour niveau : CIC Sud Ouest, RYDGE Conseil, Climb (M2), Praemia REIM, Caisse d'Epargne Languedoc-Roussillon assistant chargé d'affaires (Bac+5), Omnes Capital (dernière année de grande école). Recherche Île-de-France interrompue par la limite de débit LinkedIn. Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
 
