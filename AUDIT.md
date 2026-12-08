@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 7 décembre 2026
+## Dernier passage : 8 décembre 2026
+
+Revérification de 54 offres (51 LinkedIn, WTTJ Anaxago et Corum, BNP Paribas) : 3 expirées (La France Mutualiste et Caisse d'Épargne Côte d'Azur, pages LinkedIn introuvables ; BNP Paribas conseiller en gestion de patrimoine, « offre déjà pourvue »). 3 ajoutées : Camerone Capital assistant CGP republiée (score 90, fiche réactivée), Caisse d'Epargne Grand Est Europe marché des grandes entreprises (68), Caisse d'Epargne Normandie chargé d'affaires grands comptes ETI, M1 accepté (68). **59 actives : objectif de 40 atteint.** Écartées pour niveau : Greyvale (M2), CE Normandie expertises et La Banque Postale Valbonne (Bac+5), BNP Paribas AM Strategic Partnership Office (grande école, début périmé). Plusieurs autres écartées pour début en mars 2027 (HSBC, Global Icons, Arkéa ProCapital middle office) ou hors cible. Recherche limitée à 6 requêtes LinkedIn (refus de débit 429 fréquents). Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
+
+## Passage du 7 décembre 2026
 
 Revérification de 51 offres (LinkedIn, WTTJ, BNP Paribas) : 1 expirée (Camerone Capital, page LinkedIn introuvable). 4 ajoutées : Arkéa ProCapital Services gestionnaire assurance vie (score 84), CACEIS Client Coverage Manager (82), Caisse d'Epargne Ile-de-France chargé d'affaires entrepreneurs (82), Crédit Agricole du Languedoc chargé d'affaires PME/ETI à Narbonne (70). **59 actives : objectif de 40 atteint.** Écartées pour niveau : Crédit Mutuel Arkéa (coverage family office, capital investissement), ClubFunding x2, Sienna IM, Groupe Premium, Swiss Life AM, CA Toulouse 31, Coinhouse (Bac+5, M2 ou dernière année). Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
 
