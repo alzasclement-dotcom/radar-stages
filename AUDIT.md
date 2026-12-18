@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 17 décembre 2026
+## Dernier passage : 18 décembre 2026
+
+Revérification de 77 offres (72 LinkedIn, 5 Welcome to the Jungle) : 4 expirées (Crédit Agricole Alpes Provence assistant banquier privé, HSBC REIM gestion des associés de SCPI, Climb back et middle office, BRED private equity). 3 ajoutées (CACEIS analyste financement de fonds de private equity, CACEIS back office FDS, CIC Lyonnaise de Banque chargé d'affaires entreprises à Chambéry). **81 actives, objectif de 40 atteint.** Les 5 offres Rothschild & Co ne sont pas revérifiées (site refusé dans le navigateur intégré en exécution automatique). Beaucoup de nouvelles annonces écartées pour niveau (M2, Bac+5 ou dernière année : AXA allocataire d'actifs, Tikehau, Swiss Life AM, Groupama Immobilier, Caisse d'Epargne Ile-de-France, BPMED, ClubFunding) ou pour un début en mars 2027.
+
+## Passage du 17 décembre 2026
 
 Revérification de 72 offres (70 LinkedIn, WTTJ Anaxago et Corum) : 2 expirées, pages LinkedIn introuvables à deux essais (Patrimovie assistant gestionnaire de patrimoine, Natixis Wealth Management business development). 7 ajoutées : Climb back et middle office en gestion de patrimoine, M1 accepté (score 82), Siparex middle office relations investisseurs à Lyon (78), Banque BCP chargé d'affaires professionnels, M1 accepté (72), La Banque Postale assistant chargé d'affaires à Courbevoie, Bac+4 (72), BRED private equity, Bac+4 (69), Natixis CIB analyste crédit, Bac+4/5 (67), ODDO BHF client servicing, ambitieuse (62). **82 actives : objectif de 40 atteint.** Écartées pour niveau : Caisse d'Épargne Île-de-France Opéra et Haussmann, Banque Populaire Grand Ouest banque privée, AMF Épargne Info Service, BPCE Vie private equity, HSBC coverage asset managers. Écartées aussi : débuts en mars 2027 ou après (Otoktone, BPCE analyste corporate, Mirova, Crédit Agricole des Côtes d'Armor), marketing, opérations de marché ou profils trop techniques. Société Générale Nouvelle-Aquitaine non ouverte : plafond de 5 offres par employeur atteint. 12 requêtes LinkedIn, 2 recherches WTTJ ; sites carrières et Indeed non faits. Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré).
 
