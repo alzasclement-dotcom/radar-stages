@@ -24,7 +24,11 @@ Recherches LinkedIn ciblées AXA, Crédit Agricole, BNP Paribas et banques priv�
 - Les offres affichées dans votre fil LinkedIn personnalisé n'apparaissent pas toutes dans la recherche publique : si une offre vous intéresse et manque, envoyez-moi son lien.
 
 
-## Dernier passage : 18 décembre 2026
+## Dernier passage : 19 décembre 2026
+
+Revérification de 76 offres (72 LinkedIn, 4 Welcome to the Jungle) : toutes encore en ligne, aucune expirée. 4 ajoutées : Valmontis stage conseiller en investissements, cabinet indépendant à Paris (score 88), CACEIS middle office PERES, Bac+3 (82), Arkéa ProCapital Services back office titres, Bac+4/5 (75), UBS intermédiaires financiers, ambitieuse (67). **85 actives, objectif de 40 atteint.** Écartées pour niveau : Edmond de Rothschild, Banque Populaire Grand Ouest (Plérin, Otoktone 3i), Groupama Immobilier, Goodvest, Lazard fixed income (Bac+5, M2 ou école d'ingénieur). Écartées aussi : débuts en mars 2027 ou après (Caisse d'Epargne Ile-de-France Paris 1er, Eurazeo, Covéa Finance, Crédit Agricole Centre-est et Côtes d'Armor, Lazard gestion privée), HSBC coverage asset managers (banque d'investissement), annonces WTTJ plus disponibles (Ardian, Family Ventures), LCL Montpellier (plafond de 5 offres LCL). 10 requêtes LinkedIn, une recherche WTTJ et 6 pages entreprises WTTJ ; requête « stage CGP », déclinaisons Paris, sites carrières et Indeed non faits. Offres non revérifiées : 5 Rothschild & Co (site refusé dans le navigateur intégré en exécution automatique), dont 3 sans date de publication.
+
+## Passage du 18 décembre 2026
 
 Revérification de 77 offres (72 LinkedIn, 5 Welcome to the Jungle) : 4 expirées (Crédit Agricole Alpes Provence assistant banquier privé, HSBC REIM gestion des associés de SCPI, Climb back et middle office, BRED private equity). 3 ajoutées (CACEIS analyste financement de fonds de private equity, CACEIS back office FDS, CIC Lyonnaise de Banque chargé d'affaires entreprises à Chambéry). **81 actives, objectif de 40 atteint.** Les 5 offres Rothschild & Co ne sont pas revérifiées (site refusé dans le navigateur intégré en exécution automatique). Beaucoup de nouvelles annonces écartées pour niveau (M2, Bac+5 ou dernière année : AXA allocataire d'actifs, Tikehau, Swiss Life AM, Groupama Immobilier, Caisse d'Epargne Ile-de-France, BPMED, ClubFunding) ou pour un début en mars 2027.
 

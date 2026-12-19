@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-18",
+  "derniere_mise_a_jour": "2026-12-19",
   "journal": [
     {
       "date": "2026-10-19",
@@ -474,6 +474,23 @@
         "Écartées pour autre motif : début en mars 2027 ou après (Caisse d'Epargne Ile-de-France assistant banquier privé Paris 1er, Banque Populaire Grand Ouest projets banque privée et conseiller clientèle entreprises, Tikehau financial analyst) ; Praemia REIM chargé d'opérations (profil immobilier/architecture) ; AG2R développement commercial et marketing (5 mois, marketing) ; Crédit Agricole du Languedoc chargé d'affaires agri (profil agronome) ; BRED assistant partenariats (relations institutionnelles) ; Arkolia (M&A) ; CNP analyste investissements (doublon d'une offre listée).",
         "Requêtes LinkedIn faites : gestion de patrimoine, conseiller patrimonial, investor relations sales, assurance vie épargne (France, 3 jours) ; partenariats CGP distribution fonds, SCPI crowdfunding (France, 7 jours) ; banque patrimoine finance Montpellier (7 jours). WTTJ : une recherche web et la page ClubFunding. Non faits : Paris / Île-de-France et Occitanie pour chaque requête, sites carrières des employeurs, Indeed."
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "ajoutees": 4,
+      "expirees": 0,
+      "exclues_niveau_m2": 0,
+      "moins_de_7_jours": 23,
+      "sources_inaccessibles": [
+        "rothschildandco.com (ouverture refusée dans le navigateur intégré en exécution automatique ; 5 offres non revérifiées, statut inchangé)"
+      ],
+      "notes": [
+        "Revérification : 76 offres ouvertes (72 LinkedIn, 4 WTTJ), toutes encore en ligne ; aucune expirée. Quelques refus de débit LinkedIn (429) levés au second essai.",
+        "Ajoutées : Valmontis stage conseiller en investissements (cabinet indépendant, Paris), UBS intermédiaires financiers (ambitieuse, interface CGP), CACEIS middle office PERES (Bac+3), Arkéa ProCapital Services back office titres (Bac+4/5).",
+        "Écartées pour niveau (jamais listées) : Edmond de Rothschild assistant banquier privé (Bac+5), Banque Populaire Grand Ouest conseiller clientèle entreprises Plérin et Otoktone 3i (M2), Groupama Immobilier fund manager junior (M2), Goodvest analyste ISR (Bac+5), Lazard assistant de gestion fixed income (école d'ingénieur).",
+        "Écartées pour autre motif : début en mars 2027 ou après (Caisse d'Epargne Ile-de-France assistant banquier privé Paris 1er, Eurazeo client services IR, Covéa Finance chargé de performance, Crédit Agricole Centre-est venture capital, Crédit Agricole des Côtes d'Armor middle office, Lazard business development gestion privée) ; HSBC coverage asset managers (banque d'investissement, crédit sur dérivés) ; Ardian relations investisseurs et Family Ventures (annonces plus disponibles) ; Positiv fundraising (associatif) ; Iroko analyste investissement (acquisitions immobilières, profil grande école spécialisé immobilier) ; LCL chargé d'affaires entreprises Montpellier (plafond de 5 offres LCL atteint) ; postes Banque Populaire Rives de Paris et Aptic (emplois, pas des stages).",
+        "Requêtes LinkedIn faites : gestion de patrimoine, conseiller patrimonial, investor relations sales (France, 3 jours) ; partenariats CGP distribution fonds, assurance vie épargne, SCPI crowdfunding, gestion pilotée allocation (France, 7 jours) ; banque patrimoine finance Montpellier et investissement épargne patrimoine Occitanie (7 jours). WTTJ : une recherche web et les pages Goodvest, Iroko, Corum, Ardian (Ramify, Altaroc, Enerfip : pages entreprise introuvables, 404). Non faits : requête « stage CGP », déclinaisons Paris / Île-de-France, sites carrières des employeurs, Indeed."
+      ]
     }
   ],
   "offres": [
@@ -502,7 +519,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -532,7 +549,7 @@
       "date_publication": "2026-12-01",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -561,7 +578,7 @@
       "date_publication": "2026-12-15",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -591,7 +608,7 @@
       "date_publication": "2026-11-23",
       "date_estimee": false,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -620,10 +637,41 @@
       "date_publication": "2026-12-03",
       "date_estimee": true,
       "premiere_detection": "2026-12-06",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
+    },
+    {
+      "id": "25265a6a4a9f",
+      "titre": "Stage conseiller(e) en investissements",
+      "entreprise": "Valmontis",
+      "famille": "cgp",
+      "ambitieuse": false,
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "metier": "patrimoine",
+      "date_debut": null,
+      "duree": 6,
+      "niveau": "non_precise",
+      "competences": [
+        "relation_patrimoniale",
+        "assurance_vie",
+        "marches"
+      ],
+      "score": 88,
+      "pourquoi": "Cabinet indépendant en architecture ouverte (assurance vie, ETF, non coté, fonds de partenaires) aux côtés du fondateur : très proche du projet de conseil en investissement et de l'expérience en banque privée Swiss Life.",
+      "vigilance": "Démarrage annoncé « immédiat » : vérifier qu'un début en janvier 2027 est possible ; cabinet créé en 2026, part de prospection commerciale à prévoir.",
+      "angle": "Montrer la capacité à construire une allocation pour un client patrimonial et à prospecter, en s'appuyant sur les objectifs commerciaux atteints au Crédit Agricole.",
+      "url": "https://www.linkedin.com/jobs/view/4504345876",
+      "type_source": "agregateur",
+      "date_publication": "2026-12-19",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-19",
+      "derniere_verification": "2026-12-19",
+      "statut": "active",
+      "deja_postule": false,
+      "type_employeur": "niche"
     },
     {
       "id": "122b8b448525",
@@ -647,7 +695,7 @@
       "date_publication": "2026-11-25",
       "date_estimee": true,
       "premiere_detection": "2026-11-26",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -676,7 +724,7 @@
       "date_publication": "2026-11-30",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -706,7 +754,7 @@
       "date_publication": "2026-12-11",
       "date_estimee": false,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -735,7 +783,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -764,7 +812,7 @@
       "date_publication": "2026-12-06",
       "date_estimee": true,
       "premiere_detection": "2026-12-06",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -793,7 +841,7 @@
       "date_publication": "2026-12-14",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -822,7 +870,7 @@
       "date_publication": "2026-12-14",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -853,7 +901,7 @@
       "date_publication": "2026-12-15",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -883,7 +931,7 @@
       "date_publication": "2026-12-14",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -912,37 +960,36 @@
       "date_publication": "2026-12-11",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
     },
     {
-      "id": "e0d4f2f33c46",
-      "titre": "Stage - Client Coverage Manager H/F",
+      "id": "b0e09a62f524",
+      "titre": "Stage - Gestionnaire Middle Office (PERES) H/F",
       "entreprise": "CACEIS",
       "famille": "autre",
       "ambitieuse": false,
       "ville": "Montrouge",
       "region": "Île-de-France",
-      "metier": "sales_ir",
+      "metier": "asset_management",
       "date_debut": null,
       "duree": null,
       "niveau": "bac3_4",
       "competences": [
-        "excel_vba_python",
-        "marches"
+        "excel_vba_python"
       ],
       "score": 82,
-      "pourquoi": "Appui à une équipe commerciale qui suit des sociétés de gestion clientes : supports de présentation, CRM, préparation des rendez-vous, un rôle proche de la distribution vue chez Enerfip.",
-      "vigilance": "Clientèle institutionnelle (services aux investisseurs), pas de particuliers ; date de début et durée non indiquées, à vérifier ; anglais exigé.",
-      "angle": "Mettre en avant les reportings automatisés sous Excel/VBA et l'habitude de suivre un portefeuille de clients avec des objectifs.",
-      "url": "https://www.linkedin.com/jobs/view/4482531800",
+      "pourquoi": "Middle office de fonds de private equity et d'immobilier (appels de fonds, distributions, rapports aux investisseurs) : une vue concrète du non coté, utile pour un futur conseil en architecture ouverte.",
+      "vigilance": "Poste d'opérations ; date de début et durée non précisées, à vérifier ; connaissance de l'administration de fonds (FCPR, FCPI) attendue.",
+      "angle": "Mettre en avant l'automatisation de reportings sous Excel et le sens du service client acquis en banque et en assurance.",
+      "url": "https://www.linkedin.com/jobs/view/4485500938",
       "type_source": "agregateur",
-      "date_publication": "2026-11-19",
-      "date_estimee": false,
-      "premiere_detection": "2026-12-07",
-      "derniere_verification": "2026-12-18",
+      "date_publication": "2026-12-18",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-19",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -971,7 +1018,7 @@
       "date_publication": "2026-12-17",
       "date_estimee": true,
       "premiere_detection": "2026-12-18",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1000,7 +1047,7 @@
       "date_publication": "2026-12-08",
       "date_estimee": false,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1029,7 +1076,7 @@
       "date_publication": "2026-12-15",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1058,7 +1105,7 @@
       "date_publication": "2026-11-21",
       "date_estimee": true,
       "premiere_detection": "2026-11-26",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1087,7 +1134,7 @@
       "date_publication": "2026-12-11",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1116,7 +1163,7 @@
       "date_publication": "2026-12-03",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1147,7 +1194,7 @@
       "date_publication": "2026-11-28",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1177,7 +1224,7 @@
       "date_publication": "2026-12-15",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1207,7 +1254,7 @@
       "date_publication": "2026-11-21",
       "date_estimee": true,
       "premiere_detection": "2026-11-26",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1236,7 +1283,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1266,7 +1313,7 @@
       "date_publication": "2026-11-23",
       "date_estimee": true,
       "premiere_detection": "2026-11-24",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1295,7 +1342,7 @@
       "date_publication": "2026-12-02",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1324,7 +1371,7 @@
       "date_publication": "2026-12-02",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1353,7 +1400,7 @@
       "date_publication": "2026-12-01",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1382,10 +1429,40 @@
       "date_publication": "2026-11-17",
       "date_estimee": true,
       "premiere_detection": "2026-12-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
+    },
+    {
+      "id": "e0d4f2f33c46",
+      "titre": "Stage - Client Coverage Manager H/F",
+      "entreprise": "CACEIS",
+      "famille": "autre",
+      "ambitieuse": false,
+      "ville": "Montrouge",
+      "region": "Île-de-France",
+      "metier": "sales_ir",
+      "date_debut": null,
+      "duree": null,
+      "niveau": "bac3_4",
+      "competences": [
+        "excel_vba_python",
+        "marches"
+      ],
+      "score": 77,
+      "pourquoi": "Appui à une équipe commerciale qui suit des sociétés de gestion clientes : supports de présentation, CRM, préparation des rendez-vous, un rôle proche de la distribution vue chez Enerfip.",
+      "vigilance": "Clientèle institutionnelle (services aux investisseurs), pas de particuliers ; date de début et durée non indiquées, à vérifier ; anglais exigé.",
+      "angle": "Mettre en avant les reportings automatisés sous Excel/VBA et l'habitude de suivre un portefeuille de clients avec des objectifs.",
+      "url": "https://www.linkedin.com/jobs/view/4482531800",
+      "type_source": "agregateur",
+      "date_publication": "2026-11-19",
+      "date_estimee": false,
+      "premiere_detection": "2026-12-07",
+      "derniere_verification": "2026-12-19",
+      "statut": "active",
+      "deja_postule": false,
+      "type_employeur": "grand_groupe"
     },
     {
       "id": "493195c389cf",
@@ -1412,7 +1489,7 @@
       "date_publication": "2026-12-11",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1441,7 +1518,7 @@
       "date_publication": "2026-12-10",
       "date_estimee": false,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1470,7 +1547,7 @@
       "date_publication": "2026-12-10",
       "date_estimee": false,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1500,37 +1577,39 @@
       "date_publication": "2026-11-20",
       "date_estimee": true,
       "premiere_detection": "2026-11-25",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
     },
     {
-      "id": "9d516e19af7c",
-      "titre": "Stage - Assistant Chargé d'affaires filière Nautisme H/F",
-      "entreprise": "Caisse d'Epargne Côte d'Azur",
-      "famille": "reseau_bancaire",
+      "id": "8e0180f4e64f",
+      "titre": "Stage (6 mois) - Back Office Titres",
+      "entreprise": "Arkéa ProCapital Services",
+      "famille": "autre",
       "ambitieuse": false,
-      "ville": "Cannes",
-      "region": "Provence-Alpes-Côte d'Azur",
-      "metier": "banque_finance",
+      "ville": "Courbevoie",
+      "region": "Île-de-France",
+      "metier": "asset_management",
       "date_debut": "2027-01",
       "duree": 6,
-      "niveau": "bac3_4",
-      "competences": [],
-      "score": 74,
-      "pourquoi": "Appui aux chargés d'affaires d'une filière spécialisée, dans le cadre d'un master, pour compléter l'expérience réseau du Crédit Agricole côté entreprises.",
-      "vigilance": "Marché des entreprises (nautisme), éloigné de la gestion de patrimoine ; début janvier 2027 pour 6 mois.",
-      "angle": "Souligner le sens commercial et la coordination avec les filiales, déjà pratiquée en réseau d'agences.",
-      "url": "https://www.linkedin.com/jobs/view/4475217570",
+      "niveau": "bac4_5",
+      "competences": [
+        "marches"
+      ],
+      "score": 75,
+      "pourquoi": "Opérations titres chez un teneur de comptes au service de courtiers en ligne et de distributeurs : permet de comprendre la chaîne d'exécution des placements des épargnants.",
+      "vigilance": "Poste de back office, peu de relation client directe ; début en janvier ou février 2027 à préciser.",
+      "angle": "Relier la culture marchés (actions, ETF, obligations) à la rigueur opérationnelle et aux outils Excel.",
+      "url": "https://www.linkedin.com/jobs/view/4501986752",
       "type_source": "agregateur",
-      "date_publication": "2026-12-12",
-      "date_estimee": false,
-      "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "date_publication": "2026-12-15",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-19",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
-      "type_employeur": "grand_groupe"
+      "type_employeur": "niche"
     },
     {
       "id": "93e0584b4b24",
@@ -1554,7 +1633,7 @@
       "date_publication": "2026-12-14",
       "date_estimee": true,
       "premiere_detection": "2026-12-16",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1583,7 +1662,7 @@
       "date_publication": "2026-12-01",
       "date_estimee": true,
       "premiere_detection": "2026-12-07",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1613,7 +1692,7 @@
       "date_publication": "2026-11-17",
       "date_estimee": false,
       "premiere_detection": "2026-11-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1643,7 +1722,7 @@
       "date_publication": "2026-10-13",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1672,7 +1751,7 @@
       "date_publication": "2026-11-11",
       "date_estimee": true,
       "premiere_detection": "2026-11-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1701,7 +1780,7 @@
       "date_publication": "2026-10-19",
       "date_estimee": false,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1728,7 +1807,7 @@
       "date_publication": "2026-12-17",
       "date_estimee": false,
       "premiere_detection": "2026-12-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1755,7 +1834,7 @@
       "date_publication": "2026-11-28",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1784,7 +1863,7 @@
       "date_publication": "2026-11-26",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1811,7 +1890,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": false,
       "premiere_detection": "2026-12-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1840,7 +1919,7 @@
       "date_publication": "2026-11-24",
       "date_estimee": true,
       "premiere_detection": "2026-11-26",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1870,7 +1949,7 @@
       "date_publication": "2026-12-08",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1899,7 +1978,34 @@
       "date_publication": "2026-12-08",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
+      "statut": "active",
+      "deja_postule": false,
+      "type_employeur": "grand_groupe"
+    },
+    {
+      "id": "9d516e19af7c",
+      "titre": "Stage - Assistant Chargé d'affaires filière Nautisme H/F",
+      "entreprise": "Caisse d'Epargne Côte d'Azur",
+      "famille": "reseau_bancaire",
+      "ambitieuse": false,
+      "ville": "Cannes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "metier": "banque_finance",
+      "date_debut": "2027-01",
+      "duree": 6,
+      "niveau": "bac3_4",
+      "competences": [],
+      "score": 70,
+      "pourquoi": "Appui aux chargés d'affaires d'une filière spécialisée, dans le cadre d'un master, pour compléter l'expérience réseau du Crédit Agricole côté entreprises.",
+      "vigilance": "Marché des entreprises (nautisme), éloigné de la gestion de patrimoine ; début janvier 2027 pour 6 mois.",
+      "angle": "Souligner le sens commercial et la coordination avec les filiales, déjà pratiquée en réseau d'agences.",
+      "url": "https://www.linkedin.com/jobs/view/4475217570",
+      "type_source": "agregateur",
+      "date_publication": "2026-12-12",
+      "date_estimee": false,
+      "premiere_detection": "2026-12-13",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1929,7 +2035,7 @@
       "date_publication": "2026-11-10",
       "date_estimee": true,
       "premiere_detection": "2026-11-14",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -1958,7 +2064,7 @@
       "date_publication": "2026-12-09",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -1987,7 +2093,7 @@
       "date_publication": "2026-10-12",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2016,7 +2122,7 @@
       "date_publication": "2026-12-17",
       "date_estimee": true,
       "premiere_detection": "2026-12-18",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2043,7 +2149,7 @@
       "date_publication": "2026-12-09",
       "date_estimee": false,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2073,7 +2179,7 @@
       "date_publication": "2026-11-06",
       "date_estimee": true,
       "premiere_detection": "2026-12-06",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2102,7 +2208,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": true,
       "premiere_detection": "2026-12-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2131,7 +2237,36 @@
       "date_publication": "2026-11-30",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
+      "statut": "active",
+      "deja_postule": false,
+      "type_employeur": "niche"
+    },
+    {
+      "id": "62841701f6dc",
+      "titre": "Stage - Intermédiaires Financiers",
+      "entreprise": "UBS",
+      "famille": "gestion_patrimoniale",
+      "ambitieuse": true,
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "metier": "sales_ir",
+      "date_debut": "2027-01",
+      "duree": 6,
+      "niveau": "non_precise",
+      "competences": [
+        "relation_patrimoniale"
+      ],
+      "score": 67,
+      "pourquoi": "Interface entre la banque et ses intermédiaires (CGP, sociétés de gestion, assureurs) : un poste de distribution vers les CGP qui recoupe la relation client patrimoniale déjà pratiquée.",
+      "vigilance": "Maison prestigieuse ; tâches surtout administratives (reportings, accès plateforme, KYC) ; niveau d'études non précisé, convention couvrant 6 mois exigée.",
+      "angle": "Insister sur la connaissance du métier de CGP et la rigueur sur les dossiers clients acquise chez AXA et Swiss Life.",
+      "url": "https://www.linkedin.com/jobs/view/4453131468",
+      "type_source": "agregateur",
+      "date_publication": "2026-12-19",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-19",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2160,7 +2295,7 @@
       "date_publication": "2026-12-01",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2189,7 +2324,7 @@
       "date_publication": "2026-11-30",
       "date_estimee": false,
       "premiere_detection": "2026-12-07",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2219,7 +2354,7 @@
       "date_publication": "2026-11-30",
       "date_estimee": false,
       "premiere_detection": "2026-12-02",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2248,7 +2383,7 @@
       "date_publication": "2026-12-14",
       "date_estimee": false,
       "premiere_detection": "2026-12-15",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2277,7 +2412,7 @@
       "date_publication": "2026-12-08",
       "date_estimee": true,
       "premiere_detection": "2026-12-08",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2306,7 +2441,7 @@
       "date_publication": "2026-12-07",
       "date_estimee": true,
       "premiere_detection": "2026-12-08",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2335,7 +2470,7 @@
       "date_publication": "2026-10-19",
       "date_estimee": false,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2362,34 +2497,7 @@
       "date_publication": "2026-11-25",
       "date_estimee": true,
       "premiere_detection": "2026-11-26",
-      "derniere_verification": "2026-12-18",
-      "statut": "active",
-      "deja_postule": false,
-      "type_employeur": "grand_groupe"
-    },
-    {
-      "id": "3a60bf7bce68",
-      "titre": "STAGE - Chargé d'Affaires Entreprises Adjoint H/F - Toulouse",
-      "entreprise": "LCL",
-      "famille": "reseau_bancaire",
-      "ambitieuse": false,
-      "ville": "Toulouse",
-      "region": "Occitanie",
-      "metier": "banque_finance",
-      "date_debut": null,
-      "duree": null,
-      "niveau": "non_precise",
-      "competences": [],
-      "score": 64,
-      "pourquoi": "Adjoint d'un chargé d'affaires entreprises du réseau LCL en Occitanie, avec perspective d'embauche à l'issue des études.",
-      "vigilance": "Niveau, début et durée non précisés sur la page ; banque d'entreprise.",
-      "angle": "Relier l'expérience au Crédit Agricole à la connaissance du groupe et du réseau LCL.",
-      "url": "https://www.linkedin.com/jobs/view/4484093260",
-      "type_source": "agregateur",
-      "date_publication": "2026-11-19",
-      "date_estimee": true,
-      "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2419,7 +2527,7 @@
       "date_publication": "2026-11-03",
       "date_estimee": true,
       "premiere_detection": "2026-11-04",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2448,7 +2556,7 @@
       "date_publication": "2026-12-16",
       "date_estimee": false,
       "premiere_detection": "2026-12-17",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2477,7 +2585,7 @@
       "date_publication": "2026-11-26",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2506,7 +2614,34 @@
       "date_publication": "2026-12-17",
       "date_estimee": true,
       "premiere_detection": "2026-12-18",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
+      "statut": "active",
+      "deja_postule": false,
+      "type_employeur": "grand_groupe"
+    },
+    {
+      "id": "3a60bf7bce68",
+      "titre": "STAGE - Chargé d'Affaires Entreprises Adjoint H/F - Toulouse",
+      "entreprise": "LCL",
+      "famille": "reseau_bancaire",
+      "ambitieuse": false,
+      "ville": "Toulouse",
+      "region": "Occitanie",
+      "metier": "banque_finance",
+      "date_debut": null,
+      "duree": null,
+      "niveau": "non_precise",
+      "competences": [],
+      "score": 59,
+      "pourquoi": "Adjoint d'un chargé d'affaires entreprises du réseau LCL en Occitanie, avec perspective d'embauche à l'issue des études.",
+      "vigilance": "Niveau, début et durée non précisés sur la page ; banque d'entreprise.",
+      "angle": "Relier l'expérience au Crédit Agricole à la connaissance du groupe et du réseau LCL.",
+      "url": "https://www.linkedin.com/jobs/view/4484093260",
+      "type_source": "agregateur",
+      "date_publication": "2026-11-19",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-03",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2533,7 +2668,7 @@
       "date_publication": "2026-11-28",
       "date_estimee": true,
       "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2621,7 +2756,7 @@
       "date_publication": "2026-10-13",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2650,7 +2785,7 @@
       "date_publication": "2026-10-14",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2679,7 +2814,7 @@
       "date_publication": "2026-11-24",
       "date_estimee": true,
       "premiere_detection": "2026-12-13",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -2708,7 +2843,7 @@
       "date_publication": "2026-10-17",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
@@ -2738,7 +2873,7 @@
       "date_publication": "2026-10-16",
       "date_estimee": true,
       "premiere_detection": "2026-10-19",
-      "derniere_verification": "2026-12-18",
+      "derniere_verification": "2026-12-19",
       "statut": "active",
       "deja_postule": false,
       "type_employeur": "niche"
@@ -3486,35 +3621,6 @@
       "type_employeur": "niche"
     },
     {
-      "id": "1c6d60efdc8f",
-      "titre": "Stage - Analyste Fonds de Capital Investissement F/H",
-      "entreprise": "La France Mutualiste",
-      "famille": "assurance",
-      "ambitieuse": false,
-      "ville": "Puteaux",
-      "region": "Île-de-France",
-      "metier": "asset_management",
-      "date_debut": null,
-      "duree": null,
-      "niveau": "bac3_4",
-      "competences": [
-        "excel_vba_python"
-      ],
-      "score": 74,
-      "pourquoi": "Suivi d'un portefeuille de fonds de private equity chez un assureur épargne (reportings des sociétés de gestion, valeurs liquidatives), ouvert au M1 et proche de la sélection de fonds visée.",
-      "vigilance": "Date de début et durée non indiquées ; bases en calcul de TRI et flux de trésorerie attendues.",
-      "angle": "Mettre en avant la maîtrise d'Excel et VBA et l'intérêt pour le non coté vu côté épargnant.",
-      "url": "https://www.linkedin.com/jobs/view/4491299667",
-      "type_source": "agregateur",
-      "date_publication": "2026-11-19",
-      "date_estimee": true,
-      "premiere_detection": "2026-12-03",
-      "derniere_verification": "2026-12-08",
-      "statut": "expiree",
-      "deja_postule": false,
-      "type_employeur": "niche"
-    },
-    {
       "id": "f134afbd8299",
       "titre": "Investment Analyst Intern",
       "entreprise": "Norman K.",
@@ -3806,6 +3912,35 @@
       "statut": "expiree",
       "deja_postule": false,
       "type_employeur": "grand_groupe"
+    },
+    {
+      "id": "1c6d60efdc8f",
+      "titre": "Stage - Analyste Fonds de Capital Investissement F/H",
+      "entreprise": "La France Mutualiste",
+      "famille": "assurance",
+      "ambitieuse": false,
+      "ville": "Puteaux",
+      "region": "Île-de-France",
+      "metier": "asset_management",
+      "date_debut": null,
+      "duree": null,
+      "niveau": "bac3_4",
+      "competences": [
+        "excel_vba_python"
+      ],
+      "score": 69,
+      "pourquoi": "Suivi d'un portefeuille de fonds de private equity chez un assureur épargne (reportings des sociétés de gestion, valeurs liquidatives), ouvert au M1 et proche de la sélection de fonds visée.",
+      "vigilance": "Date de début et durée non indiquées ; bases en calcul de TRI et flux de trésorerie attendues.",
+      "angle": "Mettre en avant la maîtrise d'Excel et VBA et l'intérêt pour le non coté vu côté épargnant.",
+      "url": "https://www.linkedin.com/jobs/view/4491299667",
+      "type_source": "agregateur",
+      "date_publication": "2026-11-19",
+      "date_estimee": true,
+      "premiere_detection": "2026-12-03",
+      "derniere_verification": "2026-12-08",
+      "statut": "expiree",
+      "deja_postule": false,
+      "type_employeur": "niche"
     },
     {
       "id": "157f864472df",
